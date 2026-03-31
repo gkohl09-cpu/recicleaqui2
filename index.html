@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recicle Já • Guia de Sobrevida e Descarte Tecnológico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #09090b; color: #e4e4e7; }
+        .hero-gradient {
+            background: linear-gradient(rgba(9, 9, 11, 0.85), rgba(9, 9, 11, 0.95)), 
+                        url('https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass { background: rgba(24, 24, 27, 0.8); backdrop-filter: blur(12px); }
+        .card-hover:hover { transform: translateY(-5px); border-color: #10b981; }
+    </style>
+</head>
+<body class="selection:bg-emerald-500/30 selection:text-emerald-400">
+
+    <header class="fixed top-0 w-full z-50 border-b border-zinc-800 glass">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3 group cursor-pointer" onclick="window.location.href='#'">
+                <div class="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center text-white shadow-lg shadow-emerald-900/20 group-hover:rotate-12 transition-all">
+                    <i class="fas fa-recycle"></i>
+                </div>
+                <span class="font-bold text-xl tracking-tight text-white">Recicle Já</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
+                <a href="#sobrevida" class="hover:text-emerald-400 transition">Sobrevida</a>
+                <a href="#curiosidades" class="hover:text-emerald-400 transition">Curiosidades</a>
+                <a href="#mitos" class="hover:text-emerald-400 transition">Mitos</a>
+                <a href="#pontos-caxias" class="hover:text-emerald-400 transition">Ecopontos</a>
+                <a href="#contato" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-full transition">Newsletter</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-2xl text-white">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden flex-col bg-zinc-900 border-b border-zinc-800 p-6 gap-4 md:hidden">
+            <a href="#sobrevida" class="py-2 border-b border-zinc-800">Manutenção</a>
+            <a href="#curiosidades" class="py-2 border-b border-zinc-800">Curiosidades</a>
+            <a href="#pontos-caxias" class="py-2 border-b border-zinc-800">Pontos em Caxias</a>
+            <a href="#calculadora" class="py-2">Calculadora</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-gradient min-h-screen flex items-center pt-20">
+            <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <span class="inline-block px-4 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 rounded-full text-xs font-bold tracking-widest uppercase">Projeto Re-Hardware • 2026</span>
+                    <h1 class="text-5xl md:text-7xl font-bold leading-tight text-white">Seu hardware merece uma segunda chance.</h1>
+                    <p class="text-xl text-zinc-400 leading-relaxed">Não deixe metais preciosos virarem veneno no solo de Caxias do Sul. Aprenda a consertar, doar ou reciclar com responsabilidade.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#pontos-caxias" class="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-2xl font-bold transition flex items-center gap-3 shadow-lg shadow-emerald-900/40">
+                            <i class="fas fa-location-dot text-sm"></i> Onde descartar
+                        </a>
+                        <a href="#sobrevida" class="border border-zinc-700 hover:border-emerald-500 px-8 py-4 rounded-2xl font-bold transition">
+                            Guia de Sobrevida
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobrevida" class="py-24 bg-zinc-900/50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-white mb-4 italic">Checklist do Reciclador Consciente</h2>
+                    <p class="text-zinc-400 max-w-2xl mx-auto">Antes de levar ao ecoponto, siga estes passos fundamentais para sua segurança e para o bem do planeta.</p>
+                </div>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-3xl card-hover transition-all">
+                        <div class="text-emerald-500 text-2xl mb-4"><i class="fas fa-hdd"></i></div>
+                        <h4 class="font-bold text-white mb-2 text-lg">Backup e Formatação</h4>
+                        <p class="text-zinc-500 text-sm leading-relaxed">Salve seus dados na nuvem e restaure o padrão de fábrica. Criptografar antes de apagar é o ideal.</p>
+                    </div>
+                    <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-3xl card-hover transition-all">
+                        <div class="text-blue-500 text-2xl mb-4"><i class="fas fa-battery-half"></i></div>
+                        <h4 class="font-bold text-white mb-2 text-lg">Separação de Itens</h4>
+                        <p class="text-zinc-500 text-sm leading-relaxed">Remova pilhas e baterias estufadas. Elas devem ser entregues em coletores específicos para evitar incêndios.</p>
+                    </div>
+                    <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-3xl card-hover transition-all">
+                        <div class="text-amber-500 text-2xl mb-4"><i class="fas fa-screwdriver"></i></div>
+                        <h4 class="font-bold text-white mb-2 text-lg">Direito ao Reparo</h4>
+                        <p class="text-zinc-500 text-sm leading-relaxed">Limpeza de coolers e troca de pasta térmica podem "ressuscitar" consoles como o PS3 e notebooks antigos.</p>
+                    </div>
+                    <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-3xl card-hover transition-all">
+                        <div class="text-purple-500 text-2xl mb-4"><i class="fas fa-hand-holding-heart"></i></div>
+                        <h4 class="font-bold text-white mb-2 text-lg">Doação Direta</h4>
+                        <p class="text-zinc-500 text-sm leading-relaxed">Aparelhos funcionais podem ser úteis para escolas de informática e projetos sociais em Caxias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="curiosidades" class="py-24 bg-zinc-950 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="relative">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 bg-emerald-500/10 rounded-full blur-3xl"></div>
+                        <h2 class="text-4xl font-bold text-white mb-8">Mineração Urbana: <br><span class="text-emerald-500">Ouro no seu Bolso</span></h2>
+                        <p class="text-zinc-400 mb-6 leading-relaxed">Você sabia que uma tonelada de celulares contém cerca de <b>300x mais ouro</b> do que uma tonelada de minério extraído da terra? Reciclar é recuperar recursos valiosos.</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 bg-zinc-900/50 p-4 rounded-2xl border border-zinc-800">
+                                <div class="w-10 h-10 bg-yellow-500/20 text-yellow-500 flex items-center justify-center rounded-lg"><i class="fas fa-coins"></i></div>
+                                <div><h5 class="font-bold text-zinc-200">Metais Nobres</h5><p class="text-xs text-zinc-500 italic">Ouro, prata e platina em placas de circuito.</p></div>
+                            </div>
+                            <div class="flex items-center gap-4 bg-zinc-900/50 p-4 rounded-2xl border border-zinc-800">
+                                <div class="w-10 h-10 bg-orange-500/20 text-orange-500 flex items-center justify-center rounded-lg"><i class="fas fa-plug"></i></div>
+                                <div><h5 class="font-bold text-zinc-200">Cobre e Alumínio</h5><p class="text-xs text-zinc-500 italic">Recuperação total em cabos e dissipadores.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-zinc-900 p-8 rounded-[2rem] border border-zinc-800 relative">
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+                            <i class="fas fa-triangle-exclamation text-amber-500"></i> Riscos do Descarte Incorreto
+                        </h3>
+                        <div class="space-y-6">
+                            <div class="flex gap-4 p-4 bg-red-500/5 rounded-xl border border-red-500/10">
+                                <div class="text-red-500 text-xl"><i class="fas fa-skull"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-zinc-200">Metais Pesados</h4>
+                                    <p class="text-sm text-zinc-500">Chumbo e Cádmio contaminam o lençol freático por décadas.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-4 bg-amber-500/5 rounded-xl border border-amber-500/10">
+                                <div class="text-amber-500 text-xl"><i class="fas fa-biohazard"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-zinc-200">Químicos Tóxicos</h4>
+                                    <p class="text-sm text-zinc-500">O Mercúrio das telas danifica o sistema nervoso de quem manuseia o lixo comum.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mitos" class="py-24 bg-zinc-900/30">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-white mb-16 uppercase tracking-widest">Mitos vs. Verdades</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-zinc-900 p-8 rounded-3xl border-l-4 border-red-600">
+                        <span class="text-red-500 font-bold text-xs uppercase">Mito</span>
+                        <h4 class="text-xl font-bold text-white mt-2 mb-4">"Posso descartar tudo no lixo seco da Codeca."</h4>
+                        <p class="text-zinc-500 text-sm leading-relaxed italic">Falso! O caminhão de lixo seco comum não tem tratamento para eletrônicos. Você deve levar aos **Ecopontos oficiais**.</p>
+                    </div>
+                    <div class="bg-zinc-900 p-8 rounded-3xl border-l-4 border-emerald-600">
+                        <span class="text-emerald-500 font-bold text-xs uppercase">Verdade</span>
+                        <h4 class="text-xl font-bold text-white mt-2 mb-4">"Empresas são obrigadas a aceitar de volta o aparelho."</h4>
+                        <p class="text-zinc-500 text-sm leading-relaxed italic">Exato! A Lei de Logística Reversa obriga fabricantes (como Dell, HP, Samsung) a terem sistemas de recebimento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pontos-caxias" class="py-24 bg-zinc-950">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6 border-b border-zinc-800 pb-8">
+                    <div>
+                        <h2 class="text-4xl font-bold text-white mb-2 tracking-tighter">Ecopontos Oficiais • Caxias do Sul</h2>
+                        <p class="text-zinc-500">Descarte gratuito e seguro para toda a comunidade.</p>
+                    </div>
+                    <a href="https://greeneletron.org.br/localizador" target="_blank" class="bg-zinc-800 hover:bg-zinc-700 text-white px-6 py-3 rounded-full text-sm font-bold transition">
+                        Encontrar outros pontos <i class="fas fa-external-link-alt ml-2 text-xs opacity-50"></i>
+                    </a>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-6 text-center">
+                    <div class="bg-zinc-900 p-10 rounded-[2.5rem] border border-zinc-800 hover:scale-[1.02] transition-all">
+                        <div class="w-16 h-16 bg-emerald-500/10 text-emerald-500 flex items-center justify-center rounded-2xl mx-auto mb-6 text-2xl"><i class="fas fa-truck-loading"></i></div>
+                        <h4 class="text-2xl font-bold text-white mb-2">Codeca</h4>
+                        <p class="text-zinc-500 text-sm mb-8">Bairro Centenário<br>RSC-453 (Rota do Sol)</p>
+                        <a href="https://www.google.com/maps/search/Codeca+Caxias+do+Sul" target="_blank" class="text-white font-bold hover:text-emerald-400 transition underline underline-offset-8 decoration-emerald-500/30">Google Maps</a>
+                    </div>
+                    <div class="bg-zinc-900 p-10 rounded-[2.5rem] border border-zinc-800 hover:scale-[1.02] transition-all">
+                        <div class="w-16 h-16 bg-blue-500/10 text-blue-500 flex items-center justify-center rounded-2xl mx-auto mb-6 text-2xl"><i class="fas fa-recycle"></i></div>
+                        <h4 class="text-2xl font-bold text-white mb-2">AMBE Resíduos</h4>
+                        <p class="text-zinc-500 text-sm mb-8">Bairro Interlagos<br>Rua Claudir Rodrigues</p>
+                        <a href="https://www.google.com/maps/search/AMBE+Gerenciamento+de+Residuos+Tecnologicos" target="_blank" class="text-white font-bold hover:text-emerald-400 transition underline underline-offset-8 decoration-blue-500/30">Google Maps</a>
+                    </div>
+                    <div class="bg-zinc-900 p-10 rounded-[2.5rem] border border-zinc-800 hover:scale-[1.02] transition-all">
+                        <div class="w-16 h-16 bg-emerald-500/10 text-emerald-500 flex items-center justify-center rounded-2xl mx-auto mb-6 text-2xl"><i class="fas fa-plug"></i></div>
+                        <h4 class="text-2xl font-bold text-white mb-2">Green Eletron</h4>
+                        <p class="text-zinc-500 text-sm mb-8">Pontos em Varejistas<br>Caxias do Sul - RS</p>
+                        <a href="https://www.google.com/maps/search/coleta+lixo+eletronico+Caxias+do+Sul" target="_blank" class="text-white font-bold hover:text-emerald-400 transition underline underline-offset-8 decoration-emerald-500/30">Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="calculadora" class="py-24 bg-emerald-600">
+            <div class="max-w-4xl mx-auto px-6 text-center text-white">
+                <h2 class="text-4xl font-bold mb-12 italic">Calcule seu impacto hoje</h2>
+                <div class="bg-zinc-950 p-12 rounded-[3.5rem] shadow-2xl border border-white/5">
+                    <p class="text-zinc-400 mb-6 uppercase tracking-widest text-xs font-bold">Quantidade de Dispositivos</p>
+                    <input id="num-input" type="number" value="1" min="1" class="bg-zinc-900 border border-zinc-800 text-6xl font-bold text-center w-40 py-6 rounded-3xl mb-12 focus:outline-none focus:border-emerald-500 transition text-white">
+                    
+                    <div class="grid grid-cols-2 gap-8 text-left">
+                        <div class="p-8 bg-zinc-900 rounded-3xl border border-zinc-800">
+                            <span class="block text-emerald-500 text-xs font-bold uppercase mb-2">CO2 Economizado</span>
+                            <span id="co2-result" class="text-4xl font-bold">50 kg</span>
+                        </div>
+                        <div class="p-8 bg-zinc-900 rounded-3xl border border-zinc-800">
+                            <span class="block text-amber-500 text-xs font-bold uppercase mb-2">Metais Recuperados</span>
+                            <span id="metal-result" class="text-4xl font-bold">0,034 g</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato" class="bg-zinc-950 pt-24 pb-12 border-t border-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 mb-20 text-center md:text-left">
+                <div>
+                    <h3 class="text-4xl font-bold text-white mb-6 tracking-tighter">Recicle Já.</h3>
+                    <p class="text-zinc-500 mb-8 max-w-sm mx-auto md:mx-0">Receba nosso boletim sobre mutirões de descarte em Caxias e tutoriais do Re-Hardware.</p>
+                    <form class="flex flex-col sm:flex-row gap-4">
+                        <input type="email" placeholder="Seu melhor e-mail" class="bg-zinc-900 border border-zinc-800 px-8 py-4 rounded-full flex-1 focus:outline-none focus:border-emerald-500 transition">
+                        <button class="bg-white text-black font-bold px-10 py-4 rounded-full hover:bg-emerald-500 hover:text-white transition">Inscrever</button>
+                    </form>
+                </div>
+                <div class="flex flex-col justify-center">
+                    <div class="bg-zinc-900/50 p-8 rounded-3xl border border-zinc-800 italic">
+                        <p class="text-zinc-400 leading-relaxed font-light">"A tecnologia do amanhã depende da nossa capacidade de reaproveitar a de ontem."</p>
+                        <span class="block mt-4 text-emerald-500 font-bold">— Projeto Re-Hardware, 2026</span>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-zinc-900 flex flex-col md:flex-row justify-between items-center gap-6 text-zinc-600 text-[10px] uppercase tracking-widest">
+                <p>© 2026 Desenvolvido por Gabriel Kohl</p>
+                <div class="flex gap-8">
+                    <span>Fontes: CODECA • AMBE • Green Eletron • SINIR</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu Mobile
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+
+        // Fechar menu mobile ao clicar nos links
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+
+        // Calculadora de Impacto
+        const input = document.getElementById('num-input');
+        const co2Text = document.getElementById('co2-result');
+        const metalText = document.getElementById('metal-result');
+
+        const updateStats = () => {
+            const val = Math.max(0, parseInt(input.value) || 0);
+            co2Text.innerText = (val * 50).toLocaleString('pt-BR') + ' kg';
+            metalText.innerText = (val * 0.034).toFixed(3).replace('.', ',') + ' g';
+        };
+
+        input.addEventListener('input', updateStats);
+    </script>
+</body>
+</html>
